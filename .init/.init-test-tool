@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/tmp/kavia/workspace/code-generation/text-difference-viewer-4881-4890/diff_checker_frontend"
+}
